@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=400&size=15&duration=3000&pause=1000&color=6E7681&center=true&vCenter=true&width=500&lines=Information+Security+%40+ITMO+University;Saint-Petersburg%2C+RU;Building+things+that+work." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=20&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=Information+Security+%40+ITMO+University;Frankfurt+am+Main%2C+DE;Building+things+that+work." alt="Typing SVG" />
 
 <br>
 
@@ -25,7 +25,7 @@ Alexander Sivokon
 Information Security student @ ITMO University
 
 Focus    →   Penetration Testing · Telegram Ecosystem · iOS · Trading Bots
-Location →   Saint-Petersburg, RU
+Location →   Frankfurt am Main, DE
 Status   →   Open to freelance & collaboration
 ```
 
@@ -61,7 +61,7 @@ Status   →   Open to freelance & collaboration
 ```
 TryHackMe      →   Web Exploitation · Privilege Escalation · OSINT · Network
 Tools          →   Burp Suite · Metasploit · Nmap · Wireshark · Gobuster
-OS             →   macOS · Parrot Linux · Tails
+OS             →   macOS · Kali Linux · Tails
 ```
 
 <br>
