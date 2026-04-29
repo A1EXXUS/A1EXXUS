@@ -109,7 +109,7 @@ OS             →   macOS · Kali Linux · Tails
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=400&size=13&duration=4000&pause=2000&color=6E7681&center=true&vCenter=true&width=400&lines=t.me%2FA1EXXUS" alt="contact" />
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=400&size=13&duration=4000&pause=2000&color=6E7681&center=true&vCenter=true&width=400&lines=t.me%2FAlexxo00" alt="contact" />
 
 </div>
 
